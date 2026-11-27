@@ -46,7 +46,7 @@ export const SUBJECTS = [
               { id: "chem-3-1-4", code: "3.1.4", title: "Properties of acids and bases", status: "coming-soon", url: "/chemistry/unit-3/3-1-4/", progressKey: "chem314_step", keywords: ["acid", "base", "strong", "weak", "concentrated", "dilute"] },
               { id: "chem-3-1-5", code: "3.1.5", title: "pH", status: "coming-soon", url: "/chemistry/unit-3/3-1-5/", progressKey: "chem315_step", keywords: ["pOH", "Kw", "hydronium", "hydroxide"] },
               { id: "chem-3-1-6", code: "3.1.6", title: "Brønsted–Lowry model", status: "coming-soon", url: "/chemistry/unit-3/3-1-6/", progressKey: "chem316_step", keywords: ["Bronsted Lowry", "conjugate acid", "conjugate base", "amphiprotic", "proton donor"] },
-              { id: "chem-3-1-7", code: "3.1.7", title: "Dissociation constants", status: "coming-soon", url: "/chemistry/unit-3/3-1-7/", progressKey: "chem317_step", keywords: ["Ka", "Kb", "pKa", "buffer"] },
+              { id: "chem-3-1-7", code: "3.1.7", title: "Dissociation constants", subtitle: "Dissociation Constants", status: "live", url: "/chemistry/unit-3/3-1-7/", progressKey: "chem317_step", workKey: "chem317_student_work_v1", keywords: ["Ka", "Kb", "pKa", "buffer"] },
               { id: "chem-3-1-8", code: "3.1.8", title: "Acid–base indicators", status: "coming-soon", url: "/chemistry/unit-3/3-1-8/", progressKey: "chem318_step", keywords: ["acid base indicator", "endpoint", "colour change", "phenolphthalein", "methyl orange"] },
               { id: "chem-3-1-9", code: "3.1.9", title: "Volumetric analysis", status: "coming-soon", url: "/chemistry/unit-3/3-1-9/", progressKey: "chem319_step", keywords: ["titration", "titration curve", "equivalence point", "standard solution", "burette"] },
             ],

@@ -179,8 +179,10 @@
       var body = document.body;
       if (!t || !body) return;
       // Wait while the bundled page is still unpacking (its splash screen is showing);
-      // the document swap that follows triggers mount() again.
-      if (!state.force && document.getElementById("__bundler_thumbnail")) return;
+      // the document swap that follows triggers mount() again. Pages exported already
+      // unpacked keep the thumbnail as an inert <template>, which isn't a splash screen.
+      var splash = document.getElementById("__bundler_thumbnail");
+      if (!state.force && splash && splash.tagName !== "TEMPLATE") return;
       var top = document.getElementById(HOST_TOP);
       if (!top) {
         state.padTop = null;
